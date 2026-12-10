@@ -9,7 +9,7 @@ st.title("⚙️ Correcteur OTP - L3 Mécanique")
 
 with st.expander("🔑 Configuration (Clé API & Cours)", expanded=True):
     api_key = st.text_input("Clé API Google Gemini (AIza...)", type="password")
-    modele = st.selectbox("Modèle Gemini", ["gemini-2.5-flash", "gemini-2.5-pro"])
+    modele = st.selectbox("Modèle Gemini", ["gemini-3.5-flash-lite", "gemini-3.5-flash-preview", "gemini-2.5-pro"])
     if os.path.exists("cours_otp.pdf"):
         st.success("✅ Cours 'cours_otp.pdf' chargé !")
     else:
